@@ -3,17 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <title>Novedades | InLoop Studios</title>
-  <meta name="description" content="Actualizaciones, eventos, lanzamientos y apariciones de InLoop Studios y Shadows of Christmas Eve." />
+  <meta
+    name="description"
+    content="Actualizaciones, eventos, lanzamientos, prensa y gameplays de la comunidad de InLoop Studios y Shadows of Christmas Eve."
+  />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://inloopstudios.com/novedades/" />
   <meta name="theme-color" content="#080808" />
+  <meta name="color-scheme" content="dark" />
+
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="manifest" href="../site.webmanifest" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Marcellus&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="../styles.css" />
 </head>
 <body>
   <header class="site-header">
-    <a href="../#inicio" class="brand" aria-label="InLoop Studios">
+    <a href="../" class="brand" aria-label="InLoop Studios">
       <img src="../assets/logo-inloop.png" alt="InLoop Studios" />
     </a>
 
@@ -21,10 +38,11 @@
       <span></span><span></span><span></span>
     </button>
 
-    <nav class="nav">
-      <a href="../#inicio" data-i18n="nav.home">Inicio</a>
-      <a href="../#juego" data-i18n="nav.game">Nuestro juego</a>
-      <a href="./" data-i18n="nav.news">Novedades</a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="../" data-i18n="nav.home">Inicio</a>
+      <a href="../juegos/" data-i18n="nav.games">Juegos</a>
+      <a href="../servicios/" data-i18n="nav.services">Servicios</a>
+      <a href="./" class="active" aria-current="page" data-i18n="nav.news">Novedades</a>
       <a href="../#nosotros" data-i18n="nav.about">Quiénes somos</a>
 
       <div class="language-switch" aria-label="Selector de idioma">
@@ -41,12 +59,16 @@
     <div class="news-page-shell">
       <header class="news-header">
         <p class="kicker news-kicker" data-i18n="news.kicker">NOVEDADES</p>
-        <h1 data-i18n="news.title">Lo último de InLoop</h1>
-        <p class="news-intro" data-i18n="news.intro">Actualizaciones, eventos, lanzamientos y apariciones de InLoop Studios.</p>
+        <h1 class="glitch-title" data-i18n="news.title" data-text="Lo último de InLoop">
+          Lo último de InLoop
+        </h1>
+        <p class="news-intro" data-i18n="news.intro">
+          Actualizaciones, eventos, lanzamientos, prensa y gameplays de InLoop Studios.
+        </p>
       </header>
 
       <div class="news-toolbar" aria-label="Filtros de novedades">
-        <div class="news-filters" role="tablist" aria-label="Categorías de novedades">
+        <div class="news-filters" role="group" aria-label="Categorías de novedades">
           <button type="button" class="news-filter active" data-filter="all" data-i18n="news.filter.all" aria-pressed="true">TODAS</button>
           <button type="button" class="news-filter" data-filter="juego" data-i18n="news.filter.game" aria-pressed="false">JUEGO</button>
           <button type="button" class="news-filter" data-filter="eventos" data-i18n="news.filter.events" aria-pressed="false">EVENTOS</button>
@@ -69,61 +91,127 @@
     const newsItems = {
       es: [
         {
-          title: 'Shadows of Christmas Eve en Chile Game Showcase 2026',
-          date: '12 SEPTIEMBRE 2026',
-          dateKey: '2026-09-12',
+          title: 'Shadows of Christmas Eve — Official Demo Gameplay | Indie Fest Chile 2026',
+          date: 'INDIE FEST CHILE 2026',
+          dateKey: '2026-11-10',
           category: 'EVENTO',
-          description: 'InLoop Studios participó en Chile Game Showcase 2026 para presentar la demo y conectar con la comunidad gamer chilena.',
-          image: 'https://chilegameshowcase.com/assets/venue-2026.jpg',
+          description: 'Gameplay oficial de la demo presentado en el marco de Indie Fest Chile 2026.',
+          image: 'https://img.youtube.com/vi/HXQjDUSMFSE/maxresdefault.jpg',
+          ytFallback: 'HXQjDUSMFSE',
           type: 'external',
-          url: 'https://www.chilegameshowcase.com/',
-          slug: '',
-          cta: 'VER EVENTO →',
+          url: 'https://www.youtube.com/watch?v=HXQjDUSMFSE',
+          cta: 'VER EN YOUTUBE →',
           published: true,
           filter: 'eventos'
         },
         {
-          title: 'La demo de Shadows of Christmas Eve ya está disponible en Steam',
-          date: '8 SEPTIEMBRE 2026',
-          dateKey: '2026-09-08',
-          category: 'LANZAMIENTO',
-          description: 'Ya puedes probar la demo gratuita y añadir el juego a tu wishlist desde la página oficial de Steam.',
-          image: '../images/news/steam-thumb.png',
-          imageAlign: 'right',
+          title: 'Shadows of Christmas Eve en Weird Days: Dark Tales by Warm Light',
+          date: '2–9 NOVIEMBRE 2026',
+          dateKey: '2026-11-02',
+          category: 'EVENTO',
+          description: 'Formamos parte de la selección oficial de Dark Cocooning en Steam dedicada a mundos oscuros, peculiares y atmosféricos.',
+          image: '../images/news/weird-days-thumb.jpg',
+          type: 'external',
+          url: 'https://store.steampowered.com/curator/46222062/sale/WeirdDaysDarkTalesbyWarmLight',
+          cta: 'VER EVENTO EN STEAM →',
+          published: true,
+          filter: 'eventos'
+        },
+        {
+          title: 'Shadows of Christmas Eve en Steam Next Fest (Octubre 2026)',
+          date: '19–26 OCTUBRE 2026',
+          dateKey: '2026-10-19',
+          category: 'EVENTO',
+          description: 'Nuestra demo participó en la edición de octubre 2026 de Steam Next Fest, llegando a jugadores de todo el mundo.',
+          image: '../images/news/steam-nextfest-thumb.jpg',
           type: 'external',
           url: 'https://store.steampowered.com/app/4969370/Shadows_of_Christmas_Eve/',
-          slug: '',
           cta: 'VER EN STEAM →',
           published: true,
-          filter: 'juego'
+          filter: 'eventos'
         },
         {
-          title: 'Shadows of Christmas Eve llega a itch.io',
-          date: '4 SEPTIEMBRE 2026',
-          dateKey: '2026-09-04',
-          category: 'LANZAMIENTO',
-          description: 'La demo ya está publicada en itch.io, con acceso directo para probar la experiencia desde la web.',
-          image: '../images/news/itchio-thumb.png',
+          title: '[PC] Shadows of Christmas Eve | Demo completa en español',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-25',
+          category: 'COMUNIDAD',
+          description: 'Recorrido completo de la demo en español grabado por la comunidad.',
+          image: 'https://img.youtube.com/vi/7b94ywhNMRI/maxresdefault.jpg',
+          ytFallback: '7b94ywhNMRI',
           type: 'external',
-          url: 'https://inloopstudios.itch.io/shadows-of-christmas-eve',
-          slug: '',
-          cta: 'VER EN ITCH.IO →',
+          url: 'https://www.youtube.com/watch?v=7b94ywhNMRI',
+          cta: 'VER GAMEPLAY →',
           published: true,
-          filter: 'juego'
+          filter: 'comunidad'
         },
         {
-          title: 'Shadows of Christmas Eve aparece en Games Ardor',
-          date: '16 SEPTIEMBRE 2026',
-          dateKey: '2026-09-16',
-          category: 'PRENSA',
-          description: 'El proyecto formó parte de una selección de juegos destacados de Steam para septiembre de 2026.',
-          image: '../images/news/games-ardor-thumb.png',
+          title: 'Shadows Of Christmas Eve | ¿Es un mundo paralelo? | DEMO',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-22',
+          category: 'COMUNIDAD',
+          description: 'Gameplay y primeras impresiones explorando el misterio y los cambios de la casa.',
+          image: 'https://img.youtube.com/vi/tOuZRv6k-Jg/maxresdefault.jpg',
+          ytFallback: 'tOuZRv6k-Jg',
           type: 'external',
-          url: 'https://gamesardor.net/top-steam-games-september-2026/',
-          slug: '',
+          url: 'https://www.youtube.com/watch?v=tOuZRv6k-Jg',
+          cta: 'VER GAMEPLAY →',
+          published: true,
+          filter: 'comunidad'
+        },
+        {
+          title: 'Shadows of Christmas Eve Demo',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-18',
+          category: 'COMUNIDAD',
+          description: 'Jugando la demo gratuita de Shadows of Christmas Eve en YouTube.',
+          image: 'https://img.youtube.com/vi/MIzNazlc7i0/maxresdefault.jpg',
+          ytFallback: 'MIzNazlc7i0',
+          type: 'external',
+          url: 'https://www.youtube.com/watch?v=MIzNazlc7i0',
+          cta: 'VER GAMEPLAY →',
+          published: true,
+          filter: 'comunidad'
+        },
+        {
+          title: 'Shadows of Christmas Eve | Demo Horror Gameplay #2',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-15',
+          category: 'COMUNIDAD',
+          description: 'Segunda parte del recorrido por la pesadilla en la demo de Shadows of Christmas Eve.',
+          image: 'https://img.youtube.com/vi/x1SjJLk4fAc/maxresdefault.jpg',
+          ytFallback: 'x1SjJLk4fAc',
+          type: 'external',
+          url: 'https://www.youtube.com/watch?v=x1SjJLk4fAc',
+          cta: 'VER GAMEPLAY →',
+          published: true,
+          filter: 'comunidad'
+        },
+        {
+          title: 'Shadows of Christmas Eve | Demo Horror Gameplay #1',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-14',
+          category: 'COMUNIDAD',
+          description: 'Primera parte del gameplay probando la demo de terror psicológico.',
+          image: 'https://img.youtube.com/vi/SatZWRrLM1s/maxresdefault.jpg',
+          ytFallback: 'SatZWRrLM1s',
+          type: 'external',
+          url: 'https://www.youtube.com/watch?v=SatZWRrLM1s',
+          cta: 'VER GAMEPLAY →',
+          published: true,
+          filter: 'comunidad'
+        },
+        {
+          title: 'Shadows of Christmas Eve compartido con la comunidad',
+          date: '20 SEPTIEMBRE 2026',
+          dateKey: '2026-09-20',
+          category: 'COMUNIDAD',
+          description: 'Un creador de contenido compartió Shadows of Christmas Eve con su comunidad.',
+          image: '../images/news/instagram-reel-thumb.jpg',
+          type: 'external',
+          url: 'https://www.instagram.com/reel/DdXOxiay4Z0/',
           cta: 'VER PUBLICACIÓN →',
           published: true,
-          filter: 'prensa'
+          filter: 'comunidad'
         },
         {
           title: 'Shadows of Christmas Eve destacado en Indie Hispano',
@@ -134,24 +222,75 @@
           image: '../images/news/indie-hispano-thumb.png',
           type: 'external',
           url: 'https://majoindies.netlify.app/hispano.html#hispano-shadows-of-christmas-eve',
-          slug: '',
           cta: 'VER PUBLICACIÓN →',
           published: true,
           filter: 'prensa'
         },
         {
-          title: 'Shadows of Christmas Eve compartido con la comunidad',
-          date: '20 SEPTIEMBRE 2026',
-          dateKey: '2026-09-20',
-          category: 'COMUNIDAD',
-          description: 'Un creador de contenido compartió Shadows of Christmas Eve con su comunidad.',
-          image: '../images/news/instagram-reel-thumb.png',
+          title: 'Shadows of Christmas Eve aparece en Games Ardor',
+          date: '16 SEPTIEMBRE 2026',
+          dateKey: '2026-09-16',
+          category: 'PRENSA',
+          description: 'El proyecto formó parte de una selección de juegos destacados de Steam para septiembre de 2026.',
+          image: '../images/news/games-ardor-thumb.png',
           type: 'external',
-          url: 'https://www.instagram.com/reel/DdXOxiay4Z0/',
-          slug: '',
+          url: 'https://gamesardor.net/top-steam-games-september-2026/',
           cta: 'VER PUBLICACIÓN →',
           published: true,
-          filter: 'comunidad'
+          filter: 'prensa'
+        },
+        {
+          title: 'Shadows of Christmas Eve en Chile Game Showcase 2026',
+          date: '12 SEPTIEMBRE 2026',
+          dateKey: '2026-09-12',
+          category: 'EVENTO',
+          description: 'InLoop Studios participó en Chile Game Showcase 2026 para presentar la demo y conectar con la comunidad gamer chilena.',
+          image: 'https://chilegameshowcase.com/assets/venue-2026.jpg',
+          fallbackImage: '../assets/shadows-keyart.jpg',
+          type: 'external',
+          url: 'https://www.chilegameshowcase.com/',
+          cta: 'VER EVENTO →',
+          published: true,
+          filter: 'eventos'
+        },
+        {
+          title: 'Nuevas mejoras para la demo de Shadows of Christmas Eve',
+          date: '12 SEPTIEMBRE 2026',
+          dateKey: '2026-09-11',
+          category: 'ACTUALIZACIÓN',
+          description: 'Notas del parche: mejoras en pausa, inventario, cámara, sincronización de idioma y selector gráfico.',
+          image: '../assets/shadows-keyart.jpg',
+          type: 'internal',
+          slug: 'actualizacion-demo-septiembre-2026',
+          cta: 'LEER NOTAS →',
+          published: true,
+          filter: 'juego'
+        },
+        {
+          title: 'La demo de Shadows of Christmas Eve ya está disponible en Steam',
+          date: '8 SEPTIEMBRE 2026',
+          dateKey: '2026-09-08',
+          category: 'LANZAMIENTO',
+          description: 'Ya puedes probar la demo gratuita y añadir el juego a tu wishlist desde la página oficial de Steam.',
+          image: '../images/news/steam-thumb.jpg',
+          type: 'external',
+          url: 'https://store.steampowered.com/app/4969370/Shadows_of_Christmas_Eve/',
+          cta: 'VER EN STEAM →',
+          published: true,
+          filter: 'juego'
+        },
+        {
+          title: 'Shadows of Christmas Eve llega a itch.io',
+          date: '4 SEPTIEMBRE 2026',
+          dateKey: '2026-09-04',
+          category: 'LANZAMIENTO',
+          description: 'Shadows of Christmas Eve ya cuenta con su página oficial en itch.io con enlace directo a la demo gratuita en Steam.',
+          image: '../images/news/itchio-thumb.png',
+          type: 'external',
+          url: 'https://inloopstudios.itch.io/shadows-of-christmas-eve',
+          cta: 'VER EN ITCH.IO →',
+          published: true,
+          filter: 'juego'
         },
         {
           title: 'Gameplay trailer de la demo de Shadows of Christmas Eve',
@@ -160,9 +299,9 @@
           category: 'TRAILER',
           description: 'Un vistazo al comienzo de la demo con exploración, pistas, tensión y la primera mirada a la pesadilla.',
           image: 'https://img.youtube.com/vi/azSS-kR1qTQ/maxresdefault.jpg',
+          ytFallback: 'azSS-kR1qTQ',
           type: 'external',
           url: 'https://www.youtube.com/watch?v=azSS-kR1qTQ',
-          slug: '',
           cta: 'VER GAMEPLAY →',
           published: true,
           filter: 'juego'
@@ -174,9 +313,9 @@
           category: 'TRAILER',
           description: 'El tráiler oficial presenta la atmósfera, la tensión y la historia que rodea la casa que cambia con la pesadilla.',
           image: 'https://img.youtube.com/vi/sjTLP1u7Qiw/maxresdefault.jpg',
+          ytFallback: 'sjTLP1u7Qiw',
           type: 'external',
           url: 'https://www.youtube.com/watch?v=sjTLP1u7Qiw',
-          slug: '',
           cta: 'VER TRAILER →',
           published: true,
           filter: 'juego'
@@ -184,61 +323,127 @@
       ],
       en: [
         {
-          title: 'Shadows of Christmas Eve at Chile Game Showcase 2026',
-          date: 'SEPTEMBER 12, 2026',
-          dateKey: '2026-09-12',
+          title: 'Shadows of Christmas Eve — Official Demo Gameplay | Indie Fest Chile 2026',
+          date: 'INDIE FEST CHILE 2026',
+          dateKey: '2026-11-10',
           category: 'EVENT',
-          description: 'InLoop Studios attended Chile Game Showcase 2026 to present the demo and connect with the local gaming community.',
-          image: 'https://chilegameshowcase.com/assets/venue-2026.jpg',
+          description: 'Official demo gameplay showcase featured as part of Indie Fest Chile 2026.',
+          image: 'https://img.youtube.com/vi/HXQjDUSMFSE/maxresdefault.jpg',
+          ytFallback: 'HXQjDUSMFSE',
           type: 'external',
-          url: 'https://www.chilegameshowcase.com/',
-          slug: '',
-          cta: 'VIEW EVENT →',
+          url: 'https://www.youtube.com/watch?v=HXQjDUSMFSE',
+          cta: 'WATCH ON YOUTUBE →',
           published: true,
           filter: 'eventos'
         },
         {
-          title: 'The Shadows of Christmas Eve demo is now available on Steam',
-          date: 'SEPTEMBER 8, 2026',
-          dateKey: '2026-09-08',
-          category: 'LAUNCH',
-          description: 'You can try the free demo and add the game to your wishlist from the official Steam page.',
-          image: '../images/news/steam-thumb.png',
-          imageAlign: 'right',
+          title: 'Shadows of Christmas Eve at Weird Days: Dark Tales by Warm Light',
+          date: 'NOVEMBER 2–9, 2026',
+          dateKey: '2026-11-02',
+          category: 'EVENT',
+          description: 'Featured in Dark Cocooning’s curated Steam showcase celebrating dark, peculiar, and atmospheric indie worlds.',
+          image: '../images/news/weird-days-thumb.jpg',
+          type: 'external',
+          url: 'https://store.steampowered.com/curator/46222062/sale/WeirdDaysDarkTalesbyWarmLight',
+          cta: 'VIEW EVENT ON STEAM →',
+          published: true,
+          filter: 'eventos'
+        },
+        {
+          title: 'Shadows of Christmas Eve at Steam Next Fest (October 2026)',
+          date: 'OCTOBER 19–26, 2026',
+          dateKey: '2026-10-19',
+          category: 'EVENT',
+          description: 'Our playable demo took part in Steam Next Fest: October 2026 Edition, reaching players worldwide.',
+          image: '../images/news/steam-nextfest-thumb.jpg',
           type: 'external',
           url: 'https://store.steampowered.com/app/4969370/Shadows_of_Christmas_Eve/',
-          slug: '',
           cta: 'VIEW ON STEAM →',
           published: true,
-          filter: 'juego'
+          filter: 'eventos'
         },
         {
-          title: 'Shadows of Christmas Eve is live on itch.io',
-          date: 'SEPTEMBER 4, 2026',
-          dateKey: '2026-09-04',
-          category: 'LAUNCH',
-          description: 'The demo is now published on itch.io for direct access and early testing.',
-          image: '../images/news/itchio-thumb.png',
+          title: '[PC] Shadows of Christmas Eve | Full Demo in Spanish',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-25',
+          category: 'COMMUNITY',
+          description: 'Full playthrough of the demo recorded by the community on YouTube.',
+          image: 'https://img.youtube.com/vi/7b94ywhNMRI/maxresdefault.jpg',
+          ytFallback: '7b94ywhNMRI',
           type: 'external',
-          url: 'https://inloopstudios.itch.io/shadows-of-christmas-eve',
-          slug: '',
-          cta: 'VIEW ON ITCH.IO →',
+          url: 'https://www.youtube.com/watch?v=7b94ywhNMRI',
+          cta: 'WATCH GAMEPLAY →',
           published: true,
-          filter: 'juego'
+          filter: 'comunidad'
         },
         {
-          title: 'Shadows of Christmas Eve featured on Games Ardor',
-          date: 'SEPTEMBER 16, 2026',
-          dateKey: '2026-09-16',
-          category: 'PRESS',
-          description: 'The project was included in a curated spotlight of standout Steam games for September 2026.',
-          image: '../images/news/games-ardor-thumb.png',
+          title: 'Shadows Of Christmas Eve | ¿Es un mundo paralelo? | DEMO',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-22',
+          category: 'COMMUNITY',
+          description: 'Community gameplay and first impressions exploring the mystery and shifting house.',
+          image: 'https://img.youtube.com/vi/tOuZRv6k-Jg/maxresdefault.jpg',
+          ytFallback: 'tOuZRv6k-Jg',
           type: 'external',
-          url: 'https://gamesardor.net/top-steam-games-september-2026/',
-          slug: '',
-          cta: 'READ FEATURE →',
+          url: 'https://www.youtube.com/watch?v=tOuZRv6k-Jg',
+          cta: 'WATCH GAMEPLAY →',
           published: true,
-          filter: 'prensa'
+          filter: 'comunidad'
+        },
+        {
+          title: 'Shadows of Christmas Eve Demo',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-18',
+          category: 'COMMUNITY',
+          description: 'Community playthrough of the free Shadows of Christmas Eve demo on YouTube.',
+          image: 'https://img.youtube.com/vi/MIzNazlc7i0/maxresdefault.jpg',
+          ytFallback: 'MIzNazlc7i0',
+          type: 'external',
+          url: 'https://www.youtube.com/watch?v=MIzNazlc7i0',
+          cta: 'WATCH GAMEPLAY →',
+          published: true,
+          filter: 'comunidad'
+        },
+        {
+          title: 'Shadows of Christmas Eve | Demo Horror Gameplay #2',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-15',
+          category: 'COMMUNITY',
+          description: 'Part 2 of a horror playthrough exploring the Shadows of Christmas Eve demo.',
+          image: 'https://img.youtube.com/vi/x1SjJLk4fAc/maxresdefault.jpg',
+          ytFallback: 'x1SjJLk4fAc',
+          type: 'external',
+          url: 'https://www.youtube.com/watch?v=x1SjJLk4fAc',
+          cta: 'WATCH GAMEPLAY →',
+          published: true,
+          filter: 'comunidad'
+        },
+        {
+          title: 'Shadows of Christmas Eve | Demo Horror Gameplay #1',
+          date: 'YOUTUBE',
+          dateKey: '2026-10-14',
+          category: 'COMMUNITY',
+          description: 'Part 1 of a psychological horror playthrough of the playable demo.',
+          image: 'https://img.youtube.com/vi/SatZWRrLM1s/maxresdefault.jpg',
+          ytFallback: 'SatZWRrLM1s',
+          type: 'external',
+          url: 'https://www.youtube.com/watch?v=SatZWRrLM1s',
+          cta: 'WATCH GAMEPLAY →',
+          published: true,
+          filter: 'comunidad'
+        },
+        {
+          title: 'Shadows of Christmas Eve shared with the community',
+          date: 'SEPTEMBER 20, 2026',
+          dateKey: '2026-09-20',
+          category: 'COMMUNITY',
+          description: 'A content creator shared Shadows of Christmas Eve with their community.',
+          image: '../images/news/instagram-reel-thumb.jpg',
+          type: 'external',
+          url: 'https://www.instagram.com/reel/DdXOxiay4Z0/',
+          cta: 'VIEW POST →',
+          published: true,
+          filter: 'comunidad'
         },
         {
           title: 'Shadows of Christmas Eve featured on Indie Hispano',
@@ -249,24 +454,75 @@
           image: '../images/news/indie-hispano-thumb.png',
           type: 'external',
           url: 'https://majoindies.netlify.app/hispano.html#hispano-shadows-of-christmas-eve',
-          slug: '',
           cta: 'READ FEATURE →',
           published: true,
           filter: 'prensa'
         },
         {
-          title: 'Shadows of Christmas Eve shared with the community',
-          date: 'SEPTEMBER 20, 2026',
-          dateKey: '2026-09-20',
-          category: 'COMMUNITY',
-          description: 'A content creator shared Shadows of Christmas Eve with their community.',
-          image: '../images/news/instagram-reel-thumb.png',
+          title: 'Shadows of Christmas Eve featured on Games Ardor',
+          date: 'SEPTEMBER 16, 2026',
+          dateKey: '2026-09-16',
+          category: 'PRESS',
+          description: 'The project was included in a curated spotlight of standout Steam games for September 2026.',
+          image: '../images/news/games-ardor-thumb.png',
           type: 'external',
-          url: 'https://www.instagram.com/reel/DdXOxiay4Z0/',
-          slug: '',
-          cta: 'VIEW POST →',
+          url: 'https://gamesardor.net/top-steam-games-september-2026/',
+          cta: 'READ FEATURE →',
           published: true,
-          filter: 'comunidad'
+          filter: 'prensa'
+        },
+        {
+          title: 'Shadows of Christmas Eve at Chile Game Showcase 2026',
+          date: 'SEPTEMBER 12, 2026',
+          dateKey: '2026-09-12',
+          category: 'EVENT',
+          description: 'InLoop Studios attended Chile Game Showcase 2026 to present the demo and connect with the local gaming community.',
+          image: 'https://chilegameshowcase.com/assets/venue-2026.jpg',
+          fallbackImage: '../assets/shadows-keyart.jpg',
+          type: 'external',
+          url: 'https://www.chilegameshowcase.com/',
+          cta: 'VIEW EVENT →',
+          published: true,
+          filter: 'eventos'
+        },
+        {
+          title: 'New improvements for the Shadows of Christmas Eve demo',
+          date: 'SEPTEMBER 12, 2026',
+          dateKey: '2026-09-11',
+          category: 'UPDATE',
+          description: 'Patch notes covering pause reliability, inventory fixes, camera polish, language sync, and graphics settings.',
+          image: '../assets/shadows-keyart.jpg',
+          type: 'internal',
+          slug: 'actualizacion-demo-septiembre-2026',
+          cta: 'READ NOTES →',
+          published: true,
+          filter: 'juego'
+        },
+        {
+          title: 'The Shadows of Christmas Eve demo is now available on Steam',
+          date: 'SEPTEMBER 8, 2026',
+          dateKey: '2026-09-08',
+          category: 'LAUNCH',
+          description: 'You can try the free demo and add the game to your wishlist from the official Steam page.',
+          image: '../images/news/steam-thumb.jpg',
+          type: 'external',
+          url: 'https://store.steampowered.com/app/4969370/Shadows_of_Christmas_Eve/',
+          cta: 'VIEW ON STEAM →',
+          published: true,
+          filter: 'juego'
+        },
+        {
+          title: 'Shadows of Christmas Eve is live on itch.io',
+          date: 'SEPTEMBER 4, 2026',
+          dateKey: '2026-09-04',
+          category: 'LAUNCH',
+          description: 'Shadows of Christmas Eve now has an official page on itch.io linking directly to the free Steam demo.',
+          image: '../images/news/itchio-thumb.png',
+          type: 'external',
+          url: 'https://inloopstudios.itch.io/shadows-of-christmas-eve',
+          cta: 'VIEW ON ITCH.IO →',
+          published: true,
+          filter: 'juego'
         },
         {
           title: 'Gameplay trailer for the Shadows of Christmas Eve demo',
@@ -275,9 +531,9 @@
           category: 'TRAILER',
           description: 'A first look at the demo with exploration, clues, tension, and the first signs of the nightmare.',
           image: 'https://img.youtube.com/vi/azSS-kR1qTQ/maxresdefault.jpg',
+          ytFallback: 'azSS-kR1qTQ',
           type: 'external',
           url: 'https://www.youtube.com/watch?v=azSS-kR1qTQ',
-          slug: '',
           cta: 'WATCH GAMEPLAY →',
           published: true,
           filter: 'juego'
@@ -289,9 +545,9 @@
           category: 'TRAILER',
           description: 'The official trailer presents the atmosphere, tension, and story behind the house that changes with the nightmare.',
           image: 'https://img.youtube.com/vi/sjTLP1u7Qiw/maxresdefault.jpg',
+          ytFallback: 'sjTLP1u7Qiw',
           type: 'external',
           url: 'https://www.youtube.com/watch?v=sjTLP1u7Qiw',
-          slug: '',
           cta: 'WATCH TRAILER →',
           published: true,
           filter: 'juego'
@@ -317,21 +573,27 @@
         : visibleNews.filter(item => item.filter === filter);
 
       newsGrid.innerHTML = filtered.map((item, index) => {
-        const href = item.type === 'external' && item.url ? item.url : item.type === 'internal' && item.slug ? `./${item.slug}/` : '';
+        const href = item.type === 'external' && item.url
+          ? item.url
+          : item.type === 'internal' && item.slug
+            ? `./${item.slug}/`
+            : '';
         const tagName = href ? 'a' : 'article';
         const externalIcon = item.type === 'external' && item.url
           ? '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3h7v7M13 3L6 10M9 13H3V7"/></svg>'
           : '';
+        const ytAttr = item.ytFallback ? `data-yt-fallback="${item.ytFallback}"` : '';
+        const fallbackAttr = item.fallbackImage ? `data-img-fallback="${item.fallbackImage}"` : '';
 
         return `
           <${tagName}
             class="news-card ${item.type} ${index === 0 ? 'featured' : ''}"
             ${href ? `href="${href}"` : ''}
             ${item.type === 'external' && item.url ? 'target="_blank" rel="noopener noreferrer"' : ''}
-            aria-label="${item.title}"
+            aria-label="${item.title.replace(/"/g, '&quot;')}"
           >
-            <div class="news-card-media ${item.imageAlign === 'right' ? 'media-shift-right' : ''}">
-              <img src="${item.image}" alt="${item.title}" />
+            <div class="news-card-media">
+              <img src="${item.image}" ${ytAttr} ${fallbackAttr} loading="lazy" decoding="async" alt="${item.title.replace(/"/g, '&quot;')}" />
             </div>
             <div class="news-card-content">
               <div class="news-meta-row">
@@ -348,6 +610,13 @@
           </${tagName}>
         `;
       }).join('');
+
+      if (window.attachImageFallbacks) {
+        window.attachImageFallbacks(newsGrid);
+      }
+      if (window.observeReveals) {
+        window.observeReveals(newsGrid);
+      }
     }
 
     function syncNewsLanguage(lang) {
@@ -358,12 +627,6 @@
 
     window.addEventListener('languageChanged', (event) => {
       syncNewsLanguage(event.detail || localStorage.getItem('inloop-language') || 'es');
-    });
-
-    document.querySelectorAll('[data-lang]').forEach(button => {
-      button.addEventListener('click', () => {
-        syncNewsLanguage(button.dataset.lang);
-      });
     });
 
     filterButtons.forEach(button => {
