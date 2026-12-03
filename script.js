@@ -468,6 +468,22 @@
     });
 
     renderServiceStage(activeServiceIndex);
+
+    const path = window.location.pathname;
+    if (path.includes('/juegos')) {
+      document.title = safeLang === 'en' ? 'Games | InLoop Studios' : 'Juegos | InLoop Studios';
+    } else if (path.includes('/servicios')) {
+      document.title = safeLang === 'en' ? 'Services | InLoop Studios' : 'Servicios | InLoop Studios';
+    } else if (path.includes('/actualizacion-')) {
+      document.title = safeLang === 'en' ? 'Update | InLoop Studios' : 'Actualización | InLoop Studios';
+    } else if (path.includes('/novedades')) {
+      document.title = safeLang === 'en' ? 'News | InLoop Studios' : 'Novedades | InLoop Studios';
+    } else {
+      document.title = safeLang === 'en'
+        ? 'InLoop Studios | Games, VR & 2D/3D Art'
+        : 'InLoop Studios | Juegos, VR y arte 2D/3D';
+    }
+
     localStorage.setItem('inloop-language', safeLang);
     window.dispatchEvent(new CustomEvent('languageChanged', { detail: safeLang }));
   }
@@ -831,59 +847,13 @@
   };
 
   /* ========================================================================
-     GRANO ANALÓGICO Y TRANSICIONES ENTRE PÁGINAS
+     GRANO ANALÓGICO SUTIL
      ======================================================================== */
   if (!prefersReducedMotion) {
     const grain = document.createElement('div');
     grain.className = 'film-grain';
     grain.setAttribute('aria-hidden', 'true');
     document.body.appendChild(grain);
-
-    const veil = document.createElement('div');
-    veil.className = 'page-veil is-entering';
-    veil.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(veil);
-
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        veil.classList.remove('is-entering');
-      });
-    });
-
-    window.addEventListener('pageshow', () => {
-      veil.classList.remove('is-entering', 'is-leaving');
-    });
-
-    document.addEventListener('click', (event) => {
-      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
-        return;
-      }
-      const link = event.target.closest('a[href]');
-      if (!link) return;
-      if (link.target === '_blank' || link.hasAttribute('download') || link.hasAttribute('data-trailer-id')) return;
-
-      const rawHref = link.getAttribute('href') || '';
-      if (!rawHref || rawHref.startsWith('#') || rawHref.startsWith('mailto:') || rawHref.startsWith('javascript:')) {
-        return;
-      }
-
-      let dest;
-      try {
-        dest = new URL(link.href, window.location.href);
-      } catch (_) {
-        return;
-      }
-
-      if (dest.origin !== window.location.origin) return;
-      const samePath = dest.pathname.replace(/index\.html$/, '') === window.location.pathname.replace(/index\.html$/, '');
-      if (samePath && dest.hash) return;
-
-      event.preventDefault();
-      veil.classList.add('is-leaving');
-      setTimeout(() => {
-        window.location.href = dest.href;
-      }, 175);
-    });
   }
 
   window.attachImageFallbacks(document);

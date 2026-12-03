@@ -1,3 +1,30 @@
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation: pageFadeOut 0.24s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+::view-transition-new(root) {
+  animation: pageFadeIn 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+::view-transition-old(site-header),
+::view-transition-new(site-header) {
+  animation: none;
+}
+
+@keyframes pageFadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 :root {
   --black: #080808;
   --black-soft: #101010;
@@ -87,6 +114,7 @@ button,
   position: sticky;
   top: 0;
   z-index: 40;
+  view-transition-name: site-header;
   min-height: 82px;
   display: flex;
   align-items: center;
@@ -2570,27 +2598,6 @@ body.nightmare-mode::after {
   background-size: 200px 200px;
 }
 
-/* Transición entre páginas */
-.page-veil {
-  position: fixed;
-  inset: 0;
-  z-index: 200;
-  pointer-events: none;
-  background: #060608;
-  opacity: 0;
-  transition: opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.page-veil.is-entering {
-  opacity: 1;
-  transition: none;
-}
-
-.page-veil.is-leaving {
-  opacity: 1;
-  pointer-events: auto;
-}
-
 @media (max-width: 640px) {
   .nightmare-toast {
     right: 50%;
@@ -2623,9 +2630,13 @@ body.nightmare-mode::after {
   .hero::after,
   .portal-section::after,
   .services-editorial-section::after,
-  .page-veil,
   .film-grain {
     display: none;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
   }
 
   .reveal-item {
