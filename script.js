@@ -99,6 +99,7 @@
       'gamesPage.aboutP2': 'Prueba la demo gratuita hoy, añádelo a tu lista de deseados en Steam y acompáñanos rumbo al lanzamiento completo.',
       'gamesPage.indieFestBtn': 'Ver gameplay Indie Fest Chile 2026',
       'gamesPage.pressLink': 'Prensa y colaboraciones →',
+      'gamesPage.secMedia': 'Capturas',
       'gamesPage.gal1': 'La caja musical',
       'gamesPage.gal2': 'El mundo de los sueños',
       'gamesPage.gal3': 'Acertijos en la pesadilla',
@@ -241,6 +242,7 @@
       'gamesPage.aboutP2': 'Try the free demo today, add it to your Steam wishlist, and follow our journey toward the full release.',
       'gamesPage.indieFestBtn': 'Watch Indie Fest Chile 2026 gameplay',
       'gamesPage.pressLink': 'Press & collaborations →',
+      'gamesPage.secMedia': 'Media',
       'gamesPage.gal1': 'The music box',
       'gamesPage.gal2': 'The dreamworld',
       'gamesPage.gal3': 'Puzzles in the nightmare',
@@ -318,95 +320,85 @@
   const serviceStages = {
     es: [
       {
-        code: '01 / 05',
         title: 'Escenarios y VR',
         desc: 'Diseñamos y construimos entornos inmersivos con narrativa ambiental, iluminación cuidada y rendimiento real para Meta Quest y PC VR.',
         img: '../assets/servicios/vr-egipto.jpg',
         fit: 'cover',
-        credit: 'VR Academy · Escenario VR — Yuselen Rivero',
+        credit: 'VR Academy · Yuselen Rivero',
         tags: ['Blockout y Level Design', 'Iluminación y Atmósfera', 'Optimización Quest / PC VR']
       },
       {
-        code: '02 / 05',
         title: 'Concept art y arte 2D',
         desc: 'Definimos la dirección visual desde el primer trazo: escenarios, personajes memorables, ilustraciones, sprites, UI y arte promocional.',
         img: '../assets/servicios/2d-yuselen-cony.jpg',
         fit: 'cover',
-        credit: 'Diseño de personaje y sprites 2D — Yuselen Rivero',
+        credit: 'Diseño de personaje y sprites 2D · Yuselen Rivero',
         tags: ['Concept de Escenarios', 'Diseño de Personajes', 'Sprites, UI y Key Art']
       },
       {
-        code: '03 / 05',
         title: 'Modelado 3D',
         desc: 'Modelado, escultura digital, texturizado y rigging de personajes, criaturas, props y escenarios optimizados y listos para motor.',
         img: '../assets/servicios/3d-nicolas-alien.webp',
         fit: 'contain',
-        credit: 'Alien Cyborg (3D) — Nicolás Figuera',
+        credit: 'Alien Cyborg (3D) · Nicolás Figuera',
         tags: ['ZBrush y Blender', 'Texturizado PBR / Estilizado', 'Rigging listo para motor']
       },
       {
-        code: '04 / 05',
         title: 'Efectos visuales',
         desc: 'Partículas, atmósferas, shaders reactivos y efectos en tiempo real que elevan la tensión y dan vida a cada escena.',
         img: '../assets/servicios/vfx-nightmare.jpg',
         fit: 'cover',
-        credit: 'Shadows of Christmas Eve (Iluminación y VFX) — InLoop Studios',
+        credit: 'Shadows of Christmas Eve (VFX) · InLoop Studios',
         tags: ['VFX en Tiempo Real', 'Shaders y Atmósferas', 'Unity y Unreal Engine']
       },
       {
-        code: '05 / 05',
         title: 'Videojuegos y experiencias',
         desc: 'Desarrollo integral de videojuegos, prototipos y mundos interactivos para Unity, Unreal Engine, Roblox y Fortnite (UEFN).',
         img: '../assets/servicios/uefn-yuselen-nitestriker.webp',
         fit: 'cover',
-        credit: 'Nite Striker (Fortnite UEFN) — Yuselen Rivero',
+        credit: 'Nite Striker (Fortnite UEFN) · Yuselen Rivero',
         tags: ['Unity y Unreal Engine', 'Mundos en Roblox', 'Experiencias Fortnite (UEFN)']
       }
     ],
     en: [
       {
-        code: '01 / 05',
         title: 'Environments & VR',
         desc: 'We design and build immersive environments with environmental storytelling, atmospheric lighting, and smooth performance for Meta Quest and PC VR.',
         img: '../assets/servicios/vr-egipto.jpg',
         fit: 'cover',
-        credit: 'VR Academy · VR Environment — Yuselen Rivero',
+        credit: 'VR Academy · Yuselen Rivero',
         tags: ['Blockout & Level Design', 'Lighting & Atmosphere', 'Quest / PC VR Optimization']
       },
       {
-        code: '02 / 05',
         title: 'Concept art & 2D art',
         desc: 'Shaping visual identity from the very first sketch: worlds, memorable characters, illustration, sprites, custom UI, and promotional key art.',
         img: '../assets/servicios/2d-yuselen-cony.jpg',
         fit: 'cover',
-        credit: 'Character design & 2D sprites — Yuselen Rivero',
+        credit: 'Character design & 2D sprites · Yuselen Rivero',
         tags: ['Environment Concept Art', 'Character Design', 'Sprites, UI & Key Art']
       },
       {
-        code: '03 / 05',
         title: '3D modeling',
         desc: 'Game-ready digital sculpting, modeling, texturing, and rigging for characters, creatures, props, and environments.',
         img: '../assets/servicios/3d-nicolas-alien.webp',
         fit: 'contain',
-        credit: 'Alien Cyborg (3D) — Nicolás Figuera',
+        credit: 'Alien Cyborg (3D) · Nicolás Figuera',
         tags: ['ZBrush & Blender', 'PBR / Stylized Texturing', 'Engine-ready Rigging']
       },
       {
-        code: '04 / 05',
         title: 'Visual effects',
         desc: 'Real-time particles, volumetric moods, reactive shaders, and atmospheric effects that bring every scene to life.',
         img: '../assets/servicios/vfx-nightmare.jpg',
         fit: 'cover',
-        credit: 'Shadows of Christmas Eve (Lighting & VFX) — InLoop Studios',
+        credit: 'Shadows of Christmas Eve (VFX) · InLoop Studios',
         tags: ['Real-time VFX', 'Shaders & Atmospheres', 'Unity & Unreal Engine']
       },
       {
-        code: '05 / 05',
         title: 'Games & experiences',
         desc: 'End-to-end game development, prototypes, and interactive worlds built in Unity, Unreal Engine, Roblox, and Fortnite (UEFN).',
         img: '../assets/servicios/uefn-yuselen-nitestriker.webp',
         fit: 'cover',
-        credit: 'Nite Striker (Fortnite UEFN) — Yuselen Rivero',
+        credit: 'Nite Striker (Fortnite UEFN) · Yuselen Rivero',
         tags: ['Unity & Unreal Engine', 'Roblox Worlds', 'Fortnite (UEFN) Experiences']
       }
     ]
@@ -423,12 +415,14 @@
     const list = serviceStages[currentLang] || serviceStages.es;
     const item = list[index] || list[0];
 
-    document.getElementById('serviceStageCode').textContent = item.code;
-    document.getElementById('serviceStageCredit').textContent = item.credit;
-    document.getElementById('serviceStageTitle').textContent = item.title;
-    document.getElementById('serviceStageDesc').textContent = item.desc;
+    const creditEl = document.getElementById('serviceStageCredit');
+    const titleEl = document.getElementById('serviceStageTitle');
+    const descEl = document.getElementById('serviceStageDesc');
+    if (creditEl) creditEl.textContent = item.credit;
+    if (titleEl) titleEl.textContent = item.title;
+    if (descEl) descEl.textContent = item.desc;
     stageImg.src = item.img;
-    stageImg.alt = `${item.title} — InLoop Studios`;
+    stageImg.alt = `${item.title} | InLoop Studios`;
     stageImg.classList.toggle('is-contain', item.fit === 'contain');
 
     const tagsEl = document.getElementById('serviceStageTags');
@@ -687,7 +681,7 @@
           const list = serviceStages[currentLang] || serviceStages.es;
           const items = list.map(s => ({
             src: s.img,
-            caption: `${s.title} — ${s.credit}`
+            caption: `${s.title} · ${s.credit}`
           }));
           openLightbox(items, activeServiceIndex);
           return;
